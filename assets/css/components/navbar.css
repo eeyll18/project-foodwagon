@@ -1,0 +1,143 @@
+/* top navbar */
+.main-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  padding: 16px 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+   background-color: #fff
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.navbar-logo {
+  max-width: 197px;
+}
+
+.navbar-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 17px;
+  max-width: 565px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  /* justify-content: flex-end; */
+  padding: 0px;
+  gap: 30px;
+  max-width: 272px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.nav-link.search {
+  font-size: 16px;
+  font-weight: 700;
+  color: #424242;
+  white-space: nowrap;
+}
+
+.nav-link.login {
+  font-size: 17px;
+  background-color: #fff;
+  padding: 14px 24px;
+  border-radius: 8px;
+  box-shadow: 0px 20px 40px 0px #ffae004a;
+  box-shadow: 0px 5px 10px 0px #ffae0042;
+}
+
+.nav-link.login:hover{
+  background-color: #f172281a;
+}
+
+.login-text {
+  background-image: linear-gradient(#ffb800, #ff8a00);
+  color: transparent;
+  background-clip: text;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+
+
+/* hamburger menü */
+.hidden-checkbox{
+  display: none;
+}
+
+.hamburger-menu{
+  display: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hamburger-menu .bar{
+  width: 25px;
+  height: 3px;
+  background-color: #F17228;
+  border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.mobile-menu{
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 0;
+  background-color: #fff;
+}
+
+.mobile-menu .nav-link{
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+#menu-toggle:checked ~ .mobile-menu{
+  display: flex;
+}
+
+@media (max-width:1100px) {
+  .navbar {
+    /* gap: 1rem;  */
+    padding: 0 1rem;
+  }
+
+  .navbar-center, .navbar-right{
+    display: none;
+  }
+
+  .hamburger-menu{
+    display: flex;
+  }
+
+  .nav-link.login{
+    box-shadow: none;
+  }
+}
+
+@media (max-width:768px) {
+
+}

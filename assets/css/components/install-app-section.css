@@ -1,0 +1,306 @@
+.install-app-section {
+  background-image: linear-gradient(to left,#FFAE00,#FF8A00);
+  /* padding: 80px 20px; */
+  padding-top: 80px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 8rem;
+
+  position: relative;
+  /* overflow: hidden; */
+}
+
+.install-app-section .container {
+  width: 100%;
+  max-width: 1005px;
+  margin: 0 auto;
+
+  position: relative;
+  z-index: 1;
+}
+
+.features-banner {
+  display: flex;
+  flex-direction: row;
+  background-color: #fff;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 46px;
+  box-shadow: 0px 27px 82px 0px #ffae0047;
+
+  padding: 2rem;
+}
+
+.features-banner .features-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.features-item-title .features-item-title-text {
+  font-size: 30px;
+  font-weight: 700;
+  background-image: linear-gradient(#fb3c00, #ffb800);
+  color: transparent;
+  background-clip: text;
+}
+
+.line {
+  width: 2px;
+  height: 80px;
+  background-color: #cfcfcf;
+}
+
+/* alt kısım */
+.app-showcase {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  /* gap: 140px; */
+}
+
+.app-showcase-content {
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.app-showcase-content .content-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.app-showcase-content .content-header .content-header-title {
+  font-size: 68px;
+  font-weight: 700;
+  background-image: linear-gradient(to right, #ffb800, #ff8a00);
+  color: transparent;
+  background-clip: text;
+  white-space: nowrap;
+}
+
+.app-showcase-content .content-header .content-header-description {
+  color: #827e7e;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.content-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.content-buttons .download-google {
+  cursor: pointer;
+  background: none;
+  border: none;
+  background-color: #fff;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 24px;
+  gap: 10px;
+
+  box-shadow: 0px 20px 40px 0px #ffae004a;
+  box-shadow: 0px 5px 10px 0px #ffae0042;
+
+  transition: all 0.2s;
+}
+
+.content-buttons .download-google:hover{
+  background-color: #eee;
+}
+
+.content-buttons .download-ios {
+  cursor: pointer;
+  background: none;
+  border: none;
+  background-color: #fff;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  padding: 12px 24px;
+  gap: 10px;
+
+  box-shadow: 0px 20px 40px 0px #ffae004a;
+  box-shadow: 0px 5px 10px 0px #ffae0042;
+
+  transition: all 0.2s;
+
+}
+
+.content-buttons .download-ios:hover{
+  background-color: #eee;
+}
+
+.button-detail {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 5px;
+}
+
+.button-detail .button-detail-text {
+  color: #212121;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.button-detail .button-detail-description {
+  font-size: 18px;
+}
+
+/* curved backgorund */
+/* .install-app-section::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -5%; 
+    width: 110%;
+    height: 70%; 
+    background-color: palegreen;
+    border-radius: 50% / 80px 80px 0 0; 
+    z-index: 0;
+} */
+
+/* .install-app-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 75%; 
+    background-color: #feefd0; 
+    z-index: 0;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 70%, 85% 95%, 50% 100%, 15% 95%, 0% 70%);
+} */
+
+.install-app-section::before {
+  content: "";
+  position: absolute;
+  bottom: -100rem;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  height: 100%;
+
+  background-color: #feefd0;
+  z-index: 0;
+
+   background-image: url('../../svg/wave.svg'); 
+  background-repeat: no-repeat;
+  background-position: bottom center; 
+}
+
+ .phone{
+  position: relative;
+    height: 500px; 
+    justify-self: center;
+    bottom: -130px;    
+    right: -9rem; 
+    z-index: 2;
+
+ }
+
+ .phone .phone-back, .phone .phone-front  {
+    position: absolute;
+    bottom: 0;
+    height: 520px;      
+    width: auto;
+
+}
+
+.phone-back {
+    bottom: -60px;
+    left: -15rem;
+    /* top: 1rem; */
+    z-index: 0;
+}
+
+.phone-front {
+    left: -10px; 
+    z-index: 2;
+}
+
+@media (max-width:1200px) {
+  .phone{
+    display: none;
+  }
+
+  .app-showcase{
+    justify-content: center;
+    text-align: center;
+    gap: 1rem;
+  }
+}
+
+@media (max-width:1000px){
+  .line{
+    display: none;
+  }
+.features-banner{
+    flex-direction: row;
+    gap: 1rem;
+
+  }
+  .features-banner .features-item{
+    max-width: 200px;
+  }
+
+  .content-buttons{
+    flex-direction: row;
+    justify-content: center;
+  }
+  .app-showcase-content{
+    align-items: center;
+  }
+  .content-header{
+    margin-top: 4rem;
+    gap: 1rem;
+
+  }
+  .features-item-title .features-item-title-text{
+    font-size: 20px;
+  }
+}
+
+@media (max-width:768px) {
+  .line{
+    display: none;
+  }
+  .features-banner{
+    flex-direction: column;
+    gap: 1rem;
+
+  }
+
+  .app-showcase-content .content-header .content-header-title {
+    font-size: 43px;
+  }
+
+  .app-showcase-content{
+    align-items: center;
+  }
+  .content-header{
+    margin-top: 4rem;
+    gap: 1rem;
+
+  }
+  .content-buttons{
+    flex-direction: column;
+    justify-content: center;
+  }
+
+
+  
+}

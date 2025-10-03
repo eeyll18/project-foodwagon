@@ -1,0 +1,146 @@
+.deals-section .container {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+
+  padding: 0 1rem;
+}
+
+.deals-section {
+  padding: 80px 0;
+}
+
+.deals-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  justify-items: center;
+}
+
+.deals-grid-card {
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  /* max-width: 350px;
+  width: 100%; */
+  /* padding: 10px 0; */
+}
+
+.card-image {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-image .img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 356 / 301;
+  object-fit: cover;
+  border-radius: 1rem;
+  /* width: 356px;
+  height: 301px; */
+}
+
+.card-image .discount-badge {
+  width: 140px;
+  height: 83px;
+  background-color: #ffb30e;
+  padding-top: 10px;
+  padding-right: 18px;
+  padding-bottom: 11px;
+  padding-left: 18px;
+  border-top-right-radius: 32px;
+  border-bottom-left-radius: 16px;
+
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+  line-height: 1; /*birleştirdi*/
+
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+
+  overflow: hidden;
+}
+
+.discount-badge .discount-badge-number{
+  font-size: 60px;
+  color: #fff;
+}
+
+.discount-badge-symbols{
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.discount-badge-symbols .percent{
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.discount-badge-symbols .off{
+  font-size: 20px;
+  font-weight: 400;
+}
+
+/* .card-image .discount-badge {
+  border-top-right-radius: 16px;
+  border-bottom-left-radius: 16px;
+  position: absolute;
+  left: -1px;
+  bottom: 4px;
+} */
+
+.card-content {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
+  max-width: 204px;
+}
+
+.card-content .card-content-title {
+  color: #424242;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.card-content .card-content-description {
+  padding: 8px 16px;
+  background-color: #f1722833;
+  text-align: center;
+  border-radius: 8px;
+  color: #f17228;
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+@media (max-width: 1000px) {
+  .deals-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .deals-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .deals-grid-card {
+    margin-bottom: 1rem;
+  }
+
+  .card-content {
+    margin-top: 0.4rem;
+  }
+}

@@ -1,0 +1,68 @@
+.hero-banner {
+  min-height: 400px;
+  background-image: url("../../images/background.jpg");
+  background-repeat: no-repeat;
+  background-position: 60% 40%;
+  background-size: cover;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-banner .container {
+  width: 100%;
+  max-width: 700px;
+}
+
+.banner-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+
+.banner-content .banner-title{
+    color: #fff;
+    font-size: 48px;
+    font-weight: 900;
+    text-align: center;
+}
+
+.banner-content .banner-btn{
+    cursor: pointer;
+    background: none;
+    border: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 21px 48px;
+    background-image:linear-gradient(to right,#F17228,#F15E28) ;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.banner-content .banner-btn:hover{
+    background-image:linear-gradient(to left,#F17228,#F15E28) ;
+
+}
+
+@media (max-width:768px) {
+    .banner-content{
+        gap: 30px;
+    }
+    .banner-content .banner-title{
+        font-size: 36px;
+    }
+
+    .banner-content .banner-btn{
+        padding: 13px 24px;
+        font-size: 13px;
+    }
+}

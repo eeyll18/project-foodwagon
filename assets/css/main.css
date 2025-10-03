@@ -1,0 +1,35 @@
+@import './components/navbar.css';
+@import './components/hero-section.css';
+@import './components/deals-section.css';
+@import './components/how-it-works-section.css';
+@import './components/popular-items-section.css';
+@import './components/featured-restaurants-section.css';
+@import './components/search-food-section.css';
+@import './components/install-app-section.css';
+@import './components/advice-section.css';
+/* @import './components/advice2.css'; */
+@import './components/hero-banner-section.css';
+@import './components/footer.css';
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+
+
